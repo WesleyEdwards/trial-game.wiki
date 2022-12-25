@@ -4,4 +4,6 @@
 ![lydia-oponent](https://user-images.githubusercontent.com/97990557/208226991-4b983424-8743-40d8-8467-06d52a798c1d.png)
 ![mate-pot](https://user-images.githubusercontent.com/97990557/209288009-09b58ad3-31d9-433a-be1c-26131ae5b3e4.png)
 
-![bombilla-pic](https://user-images.githubusercontent.com/97990557/209459069-5993f9c9-e788-4494-bdc4-1d37685e11fb.png)
+
+![bombilla-pic-new](https://user-images.githubusercontent.com/97990557/209459253-164f49e2-8887-4514-8ce5-53dfee752d55.png)
+![bombilla-pic-new](https://user-images.githubusercontent.com/97990557/209459284-bc92aaef-701c-4a79-93d0-8a32db540f28.png)
