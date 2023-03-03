@@ -10,3 +10,5 @@
 ![IMG_1858~2](https://user-images.githubusercontent.com/97990557/221115615-a28fc95a-755b-452b-9699-0d0b12edcb42.JPG)
 
 ![train-clipart](https://user-images.githubusercontent.com/97990557/222792775-303dc95c-2a58-4734-b83f-183f5f9b4010.png)
+
+![penny-clipart](https://user-images.githubusercontent.com/97990557/222793756-810b6b12-60c0-4579-bfc2-298a544d3c0a.png)
