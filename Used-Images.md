@@ -19,5 +19,4 @@
 ![train-cart-orange-clipart](https://user-images.githubusercontent.com/97990557/222807299-2bf8e281-c74e-4ae2-8aa1-8cb978a98b20.png)
 ![train-cart-green-clipart](https://user-images.githubusercontent.com/97990557/222807312-a4953840-998c-4079-90e0-6f2053ffe2a6.png)
 
-![train-cart-clipart](https://user-images.githubusercontent.com/97990557/222813389-c8451410-17da-430d-be30-5559c37c993f.png)
-
+![train-cart-clipart](https://user-images.githubusercontent.com/97990557/222813726-bff9eb55-0afe-4a1d-951b-6fd63ca72008.png)
