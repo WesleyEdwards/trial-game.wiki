@@ -13,5 +13,5 @@
 
 ![penny-clipart](https://user-images.githubusercontent.com/97990557/222793756-810b6b12-60c0-4579-bfc2-298a544d3c0a.png)
 
+![train-cart-yellow-clipart](https://user-images.githubusercontent.com/97990557/222806564-64df3ddc-f74c-49bd-acb0-8193159e4ef4.png)
 
-![train-cart-yellow-clipart](https://user-images.githubusercontent.com/97990557/222806336-0559ab03-df0e-472c-9d72-767455f1f248.png)
